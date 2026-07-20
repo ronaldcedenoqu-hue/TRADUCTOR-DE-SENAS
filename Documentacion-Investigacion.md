@@ -3,7 +3,7 @@
 
 **Universidad:** FET
 **Ciudad:** Neiva, Huila
-**Autor:** [tu nombre]
+**Autores: Ronald Cedeño, Nikolas Farfan , Kevin Silva
 
 ---
 
